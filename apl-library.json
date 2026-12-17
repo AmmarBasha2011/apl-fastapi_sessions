@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_sessions",
+  "package": "fastapi-sessions",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_sessions للغة APL",
+  "description": "مكتبة fastapi_sessions للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_sessions.",
+  "entry": "fastapi_sessions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-sessions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_sessions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_sessions"
+}
